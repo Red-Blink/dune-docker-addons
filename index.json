@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-11T19:55:59Z",
+  "updatedAt": "2026-11-20T10:06:18Z",
   "addons": [
     {
       "id": "leadership-board-demo",
@@ -25,17 +25,6 @@
       "manifestUrl": "https://raw.githubusercontent.com/Red-Blink/dune-docker-addons/main/addons/eda-exchange-bot.json"
     },
     {
-      "id": "dune-ops-observability",
-      "name": "Dune Ops Observability",
-      "description": "Read-only operations addon providing NOC dashboard, player activity, spice field tracking, and OPS health monitoring through the Console bridge.",
-      "author": "DarkDante",
-      "version": "0.4.7",
-      "lifecycle": "unsupported",
-      "lifecycleMessage": "Temporarily unsupported due to compatibility issues with the current Console. Awaiting a developer update and compatibility verification.",
-      "lifecycleUrl": "",
-      "manifestUrl": "https://raw.githubusercontent.com/Red-Blink/dune-docker-addons/main/addons/dune-ops-observability.json"
-    },
-    {
       "id": "dune-airdrop-addon",
       "name": "Airdrop Manager",
       "description": "Standalone manager for playtime, daily streak, and weekly attendance-based G0 instant airdrops. WARNING: Automated airdrops require manually running a companion daemon container with the repository .env, host networking, scripts, and a Docker socket mount (which permits privileged Docker API operations).",
@@ -45,39 +34,6 @@
       "lifecycleMessage": "",
       "lifecycleUrl": "",
       "manifestUrl": "https://raw.githubusercontent.com/Red-Blink/dune-docker-addons/main/addons/dune-airdrop-addon.json"
-    },
-    {
-      "id": "fluffy-fox-status",
-      "name": "Fluffy Fox Status",
-      "description": "A lightweight hardware and system monitoring addon for Dune Docker Console.",
-      "author": "SugarFluff-WildHeart",
-      "version": "0.3.6",
-      "lifecycle": "unsupported",
-      "lifecycleMessage": "Temporarily unsupported due to compatibility issues with the current Console. Awaiting a developer update and compatibility verification.",
-      "lifecycleUrl": "",
-      "manifestUrl": "https://raw.githubusercontent.com/Red-Blink/dune-docker-addons/main/addons/fluffy-fox-status.json"
-    },
-    {
-      "id": "dune-chat-monitor",
-      "name": "Dune Chat Monitor",
-      "description": "Read-only live and history monitor for Dune: Awakening chat. The version-pinned companion collector follows dune-text-router Docker logs, persists allowed chat history in its own SQLite database, and exports generated UI JSON/history under the Console addon's web/live/ directory. Private/direct Whispers are excluded from both SQLite persistence and JSON exports.",
-      "author": "WilliamDG",
-      "version": "0.2.9",
-      "lifecycle": "unsupported",
-      "lifecycleMessage": "Temporarily unsupported due to compatibility issues with the current Console. Awaiting a developer update and compatibility verification.",
-      "lifecycleUrl": "",
-      "manifestUrl": "https://raw.githubusercontent.com/Red-Blink/dune-docker-addons/main/addons/dune-chat-monitor.json"
-    },
-    {
-      "id": "fluffyfox-ascension",
-      "name": "FluffyFox Ascension",
-      "description": "A server-owned seasonal reward track for Dune Docker Console.",
-      "author": "Fluffy Fox",
-      "version": "0.3.8",
-      "lifecycle": "unsupported",
-      "lifecycleMessage": "Temporarily unsupported due to compatibility issues with the current Console. Awaiting a developer update and compatibility verification.",
-      "lifecycleUrl": "",
-      "manifestUrl": "https://raw.githubusercontent.com/Red-Blink/dune-docker-addons/main/addons/fluffyfox-ascension.json"
     }
   ]
 }
