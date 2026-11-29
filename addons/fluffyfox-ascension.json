@@ -1,0 +1,16 @@
+{
+  "id": "fluffyfox-ascension",
+  "name": "FluffyFox Ascension",
+  "description": "A server-owned seasonal reward track for Dune Docker Console.",
+  "author": "Fluffy Fox",
+  "version": "0.3.9",
+  "type": "ui",
+  "sourceUrl": "https://github.com/SugarFluff-WildHeart/FluffyFox-Ascension",
+  "downloadUrl": "https://github.com/SugarFluff-WildHeart/FluffyFox-Ascension/releases/download/v0.3.9/fluffyfox-ascension-0.3.9.zip",
+  "sha256": "c1c8b306a8f2b2677c97f5123a46e7e0d4ae68a674f7730d3d1cc878877e493b",
+  "permissions": {
+    "players": ["read", "message"],
+    "files": ["addon-data"],
+    "rewards": ["grant"]
+  }
+}
