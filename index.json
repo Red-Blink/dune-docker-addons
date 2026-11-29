@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T11:31:42Z",
+  "updatedAt": "2026-11-29T13:39:27Z",
   "addons": [
     {
       "id": "leadership-board-demo",
@@ -40,7 +40,7 @@
       "name": "Fluffy Fox Status",
       "description": "A lightweight hardware and system monitoring addon for Dune Docker Console.",
       "author": "SugarFluff-WildHeart",
-      "version": "0.3.8",
+      "version": "0.4.5",
       "lifecycle": "active",
       "lifecycleMessage": "",
       "lifecycleUrl": "",
@@ -51,7 +51,7 @@
       "name": "FluffyFox Ascension",
       "description": "A server-owned seasonal reward track for Dune Docker Console.",
       "author": "Fluffy Fox",
-      "version": "0.3.10",
+      "version": "0.4.1",
       "lifecycle": "active",
       "lifecycleMessage": "",
       "lifecycleUrl": "",
