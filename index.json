@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-20T10:06:18Z",
+  "updatedAt": "2026-11-29T10:46:07Z",
   "addons": [
     {
       "id": "leadership-board-demo",
@@ -34,6 +34,17 @@
       "lifecycleMessage": "",
       "lifecycleUrl": "",
       "manifestUrl": "https://raw.githubusercontent.com/Red-Blink/dune-docker-addons/main/addons/dune-airdrop-addon.json"
+    },
+    {
+      "id": "fluffy-fox-status",
+      "name": "Fluffy Fox Status",
+      "description": "A lightweight hardware and system monitoring addon for Dune Docker Console.",
+      "author": "SugarFluff-WildHeart",
+      "version": "0.3.7",
+      "lifecycle": "active",
+      "lifecycleMessage": "",
+      "lifecycleUrl": "",
+      "manifestUrl": "https://raw.githubusercontent.com/Red-Blink/dune-docker-addons/main/addons/fluffy-fox-status.json"
     }
   ]
 }
