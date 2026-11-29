@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T11:04:23Z",
+  "updatedAt": "2026-11-29T11:17:31Z",
   "addons": [
     {
       "id": "leadership-board-demo",
@@ -51,7 +51,7 @@
       "name": "FluffyFox Ascension",
       "description": "A server-owned seasonal reward track for Dune Docker Console.",
       "author": "Fluffy Fox",
-      "version": "0.3.9",
+      "version": "0.3.10",
       "lifecycle": "active",
       "lifecycleMessage": "",
       "lifecycleUrl": "",
