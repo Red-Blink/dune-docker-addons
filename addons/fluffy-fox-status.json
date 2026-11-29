@@ -3,13 +3,14 @@
   "name": "Fluffy Fox Status",
   "description": "Hardware and system monitoring addon for Dune Docker Console.",
   "author": "SugarFluff WildHeart",
-  "version": "0.3.7",
+  "version": "0.3.8",
   "type": "ui",
   "sourceUrl": "https://github.com/SugarFluff-WildHeart/FluffyFox-Status",
-  "downloadUrl": "https://github.com/SugarFluff-WildHeart/FluffyFox-Status/releases/download/v0.3.7/fluffy-fox-status-0.3.7.zip",
-  "sha256": "1c4e3642a31d764df5348e3e87e6c06cb15bb29fad21e1297c3a308f0c581e72",
+  "downloadUrl": "https://github.com/SugarFluff-WildHeart/FluffyFox-Status/releases/download/v0.3.8/fluffy-fox-status-0.3.8.zip",
+  "sha256": "d1f8404673fef9a10296010417df24ef2116e295042c81c2b50cd2c94e519df1",
   "permissions": {
     "server": ["status"],
-    "ops": ["read"]
+    "ops": ["read"],
+    "files": ["addon-data"]
   }
 }

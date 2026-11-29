@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T11:17:31Z",
+  "updatedAt": "2026-11-29T11:31:42Z",
   "addons": [
     {
       "id": "leadership-board-demo",
@@ -40,7 +40,7 @@
       "name": "Fluffy Fox Status",
       "description": "A lightweight hardware and system monitoring addon for Dune Docker Console.",
       "author": "SugarFluff-WildHeart",
-      "version": "0.3.7",
+      "version": "0.3.8",
       "lifecycle": "active",
       "lifecycleMessage": "",
       "lifecycleUrl": "",
