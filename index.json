@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T10:46:07Z",
+  "updatedAt": "2026-11-29T11:17:31Z",
   "addons": [
     {
       "id": "leadership-board-demo",
@@ -45,6 +45,17 @@
       "lifecycleMessage": "",
       "lifecycleUrl": "",
       "manifestUrl": "https://raw.githubusercontent.com/Red-Blink/dune-docker-addons/main/addons/fluffy-fox-status.json"
+    },
+    {
+      "id": "fluffyfox-ascension",
+      "name": "FluffyFox Ascension",
+      "description": "A server-owned seasonal reward track for Dune Docker Console.",
+      "author": "Fluffy Fox",
+      "version": "0.3.10",
+      "lifecycle": "active",
+      "lifecycleMessage": "",
+      "lifecycleUrl": "",
+      "manifestUrl": "https://raw.githubusercontent.com/Red-Blink/dune-docker-addons/main/addons/fluffyfox-ascension.json"
     }
   ]
 }
